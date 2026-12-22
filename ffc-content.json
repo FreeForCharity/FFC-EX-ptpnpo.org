@@ -1,0 +1,27 @@
+{
+  "domain": "ptpnpo.org",
+  "charityName": "Pathway to Promise",
+  "websiteSituation": "New charity domain name but existing charity site (Wix / Squarespace / etc)",
+  "currentWebsiteUrl": "https://www.ptpnpo.org",
+  "domainRegistrar": "Wix",
+  "requesterGitHubUsername": "clarkemoyer",
+  "technicalPocGitHubUsername": "",
+  "cloudflareZoneControlled": false,
+  "footer": {
+    "email": "PathwaytoPromise26@gmail.com",
+    "phone": "7069518285",
+    "address": "Graniteville, SC",
+    "ein": "42-4087846",
+    "irsStatus": "501(c)(3) (approved)",
+    "guideStarProfileUrl": "https://app.candid.org/profile/16732155/pathway-to-promise-42-4087846",
+    "guideStarDirectProfileUrl": "https://app.candid.org/profile/16732155/pathway-to-promise/?pkId=4740fe41-f587-4a3f-8c6c-bb5e57941dd3&isActive=true",
+    "socialLinks": ["facebook: https://www.facebook.com/PathwaytoPromise26"],
+    "mission": "Pathway to Promise exists to transform lives by preparing incarcerated individuals for successful reentry through faith, education, workforce readiness, mental wellness, and accountability, turning potential into purpose and promise into reality.",
+    "donationUrl": "",
+    "volunteerUrl": ""
+  },
+  "leadership": [],
+  "generatedUtc": "2026-12-22T22:43:51.2719341Z",
+  "pendingFields": ["donationUrl", "volunteerUrl", "team"],
+  "pendingRendered": true
+}

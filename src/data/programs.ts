@@ -10,7 +10,31 @@ export type Program = {
 
 // Empty in the template: the site build (701) and the refill run (708) write
 // the charity's programs from its application.
-export const programs: Program[] = []
+export const programs: Program[] = [
+  {
+    title: 'Faith Development',
+    description:
+      'Spiritual growth, hope, forgiveness, mentoring relationships, and strong personal values.',
+  },
+  {
+    title: 'Workforce Readiness',
+    description:
+      'Resume and interview preparation, professional ethics, career exploration, teamwork, and money management.',
+  },
+  {
+    title: 'Accountability & Personal Growth',
+    description: 'Self-discipline, responsibility, goal-setting, and conflict resolution.',
+  },
+  {
+    title: 'Education & Life Skills',
+    description: 'GED support, literacy, critical thinking, and problem-solving.',
+  },
+  {
+    title: 'Mental Wellness',
+    description:
+      'Emotional resilience, healthy ways to handle stress, anger management, and self-esteem.',
+  },
+]
 
 /** Programs with a title; the section and its nav link key off this list. */
 export const configuredPrograms: Program[] = programs.filter(
